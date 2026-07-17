@@ -1,0 +1,6 @@
+{
+  "name": "Haluaghat Delivery",
+  "description": "হালুয়াঘাট হোম ডেলিভারি সার্ভিস - Haluaghat Home Delivery Service App in Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
